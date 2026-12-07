@@ -95,4 +95,4 @@ The frontend reads the backend URL from `VITE_API_URL`. Redeploy the frontend af
 - API docs: `ADD_RENDER_URL/docs`
 
 ## Author
-Manasa K M
+Poorva B R
