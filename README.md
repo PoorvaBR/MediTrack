@@ -90,9 +90,9 @@ The frontend reads the backend URL from `VITE_API_URL`. Redeploy the frontend af
 - [ ] Add your live frontend and backend links below.
 
 ## Live links
-- Frontend: `ADD_VERCEL_URL`
-- Backend: `ADD_RENDER_URL`
-- API docs: `ADD_RENDER_URL/docs`
+- Frontend: `http://localhost:5173`
+- Backend: ` http://127.0.0.1:8000`
+- API docs: ` http://127.0.0.1:8000/docs`
 
 ## Author
 Poorva B R
